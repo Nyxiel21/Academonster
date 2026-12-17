@@ -43,7 +43,8 @@ As tabelas possuem relacionamentos estabelecidos por chaves primárias (PK) e ch
 ## Modelos
 
 ### 1. Modelo de Entidade e Relacionamento
-<img width="744" height="594" alt="image" src="https://github.com/user-attachments/assets/070ed99a-a5c9-4c85-9c6c-6c391ddf8d6d" />
+<img width="1620" height="971" alt="Diagrama ER" src="https://github.com/user-attachments/assets/fffcbfad-a7a5-4148-8662-44b3c0508c7b" />
+
 
 ### 2. Modelo Relacional
 
