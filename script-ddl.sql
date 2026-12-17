@@ -125,11 +125,6 @@ CREATE TABLE IF NOT EXISTS Presenca (
         CHECK (data_hora_saida IS NULL OR data_hora_saida >= data_hora_entrada)
 );
 
-
--- =========================================================
--- ETAPA 1: EVOLUCAO DA ESTRUTURA DO BANCO (DDL)
--- =========================================================
-
 -- Regra de negocio: a academia precisa manter um contato digital dos alunos
 -- e registrar quando os dados cadastrais foram atualizados.
 -- ADD COLUMN cria novas colunas. DEFAULT define um valor inicial automatico.
