@@ -40,6 +40,13 @@ O banco de dados `Academia` é composto por oito tabelas:
 
 As tabelas possuem relacionamentos estabelecidos por chaves primárias (PK) e chaves estrangeiras (FK), garantindo a integridade dos dados.
 
+## Modelos
+
+### 1. Modelo de Entidade e Relacionamento
+<img width="744" height="594" alt="image" src="https://github.com/user-attachments/assets/070ed99a-a5c9-4c85-9c6c-6c391ddf8d6d" />
+
+### 2. Modelo Relacional
+
 ## 📂 Organização dos arquivos
 
 O projeto possui três scripts SQL, separados conforme suas responsabilidades:
