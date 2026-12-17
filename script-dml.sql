@@ -110,10 +110,6 @@ VALUES
     (4, 4, 4, '2026-11-12 14:00:00', '2026-11-12 14:40:00', 'Sessao de mobilidade'),
     (5, 5, 5, '2026-11-13 18:00:00', '2026-11-13 19:10:00', 'Treino geral acompanhado');
 
--- =====================================================
--- 4. ATUALIZACAO DE 8 REGISTROS INVESTIGADOS NO DQL
--- =====================================================
-
 -- Atualizando os emails dos tres primeiros alunos.
 
 UPDATE Aluno
@@ -153,10 +149,6 @@ WHERE codigo_treino = 1;
 UPDATE Treino
 SET objetivo = 'Desenvolver forca e resistencia muscular'
 WHERE codigo_treino = 2;
-
--- =====================================================
--- 5. INSERCAO DE REGISTROS DE TESTE PARA EXCLUSAO
--- =====================================================
 
 INSERT INTO Presenca
     (codigo_matricula, codigo_treino,
